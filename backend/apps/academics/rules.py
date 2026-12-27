@@ -2,7 +2,8 @@
 
 * Every change names the version (``updatedAt``) that the person saw. If the
   record was changed meanwhile, the change is refused, never merged.
-* The seven classes always stay: they cannot be deleted, renumbered or hidden.
+* The seven classes always stay: they cannot be deleted, renumbered or hidden,
+  and each keeps its fixed programme (Foundation 6–8, Excel 9–10, Aspire 11–12).
 * The short code of a record never changes, because pages refer to it.
 * Fees and batches are private. Showing one is a separate step, and changing
   an approved one makes it private again.
@@ -52,6 +53,12 @@ REFERENCE = {
 CLASHING = {m.Board: m.Subject, m.Subject: m.Board}
 ORDERED = (m.Programme, m.Board, m.Subject, m.DeliveryMode, m.Course, m.Batch, m.FeeItem)
 MAX_ROWS = 2000
+#: The programme of each class is fixed (owner decision 2026-12-27): Foundation 6–8,
+#: Excel 9–10, Aspire 11–12 (programme short codes, which never change). Only these
+#: seven class numbers exist.
+CLASS_PROGRAMME = {6: "foundation", 7: "foundation", 8: "foundation",
+                   9: "excel", 10: "excel", 11: "aspire", 12: "aspire"}  # fmt: skip
+PROGRAMME_NAMES = {"foundation": "Foundation", "excel": "Excel", "aspire": "Aspire"}
 
 
 def conflict() -> ApiError:
@@ -85,6 +92,23 @@ def check_version(obj, seen) -> None:
         raise conflict()
 
 
+def check_class_programme(level: m.ClassLevel, changed: list[str], *, creating: bool) -> None:
+    """Only Classes 6–12 exist, and each keeps its fixed programme (CLASS_PROGRAMME):
+    a new class, or a change or restored version that sets the programme, must name
+    exactly that programme. A change that leaves the programme alone is not refused."""
+    if level.number not in CLASS_PROGRAMME:
+        raise field_error("number", "Only Classes 6 to 12 exist.")
+    if not creating and "programme" not in changed:
+        return
+    expected = CLASS_PROGRAMME[level.number]
+    actual = level.programme.key if level.programme_id else None
+    if actual != expected:
+        raise field_error(
+            "programmeId",
+            f"Class {level.number} always belongs to {PROGRAMME_NAMES[expected]}.",
+        )
+
+
 def check_change(request, obj, changed: list[str], *, creating: bool) -> list[str]:
     """``changed``: model field names already set on ``obj``. Returns the
     fields that changed in the end."""
@@ -99,6 +123,8 @@ def check_change(request, obj, changed: list[str], *, creating: bool) -> list[st
             raise field_error("key", f"A {name} uses this short code. Pages need different ones.")
     if isinstance(obj, m.ClassLevel) and not obj.is_active:
         raise field_error("isActive", "All seven classes stay available.")
+    if isinstance(obj, m.ClassLevel):
+        check_class_programme(obj, changed, creating=creating)
     if isinstance(obj, m.Course) and "offerings" in changed:
         check_course(obj)
     gate = GATES.get(type(obj))

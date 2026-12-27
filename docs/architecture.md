@@ -2341,6 +2341,14 @@ two variables from the server's `.env` and restart. No database part.
     deleted, hidden or renumbered. Short codes are fixed after creation.
     Records that a page or record uses cannot be deleted; the answer names
     where they are used.
+  - **Fixed class programmes (built and accepted by the owner, 2026-12-27):**
+    `rules.CLASS_PROGRAMME` fixes Foundation 6–8, Excel 9–10, Aspire 11–12.
+    `check_class_programme` (inside `check_change`, so for edits, new classes and
+    restored versions alike) refuses another or no programme on `programmeId`, and
+    any class number outside 6–12. Changes that leave the programme alone are
+    unaffected. Backend only: the Programme drop-down is unchanged (owner decision).
+    No migration, no data change. Tests: `academics/tests/test_class_programme.py`
+    (28); full suite 2,196 passed.
   - **Fees and batches** start private. Approving is a separate request;
     changing an approved one makes it private again.
   - **What a class offers** (`class-levels/<id>/offer`) is one table of
