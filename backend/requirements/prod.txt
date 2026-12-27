@@ -1,0 +1,4 @@
+# RULINGMIND Academy backend - production server (Linux)
+# Not installed on the Windows development laptop.
+-r base.txt
+gunicorn>=23,<24

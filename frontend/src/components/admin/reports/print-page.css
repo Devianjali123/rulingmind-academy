@@ -1,0 +1,18 @@
+/*
+ * Print layout of the Admin Console report print view (ExportTools.tsx, Stage R-5):
+ * A4 landscape, 12 mm margins.
+ *
+ * Stage 10 Item 2: this was an inline <style> element, which the Content Security
+ * Policy (style-src-elem 'self') does not allow. It is a named page, so it applies only
+ * to the print view's own wrapper: once this file is loaded it stays loaded during
+ * in-app navigation, and an unnamed @page rule would then turn every later printout
+ * landscape too.
+ */
+@page report-print {
+  size: A4 landscape;
+  margin: 12mm;
+}
+
+.report-print-page {
+  page: report-print;
+}

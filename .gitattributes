@@ -1,0 +1,5 @@
+# Store every file exactly as it is on disk.
+# "-text" turns off line-ending conversion, so Git never changes the
+# existing mix of Windows (CRLF) and Unix (LF) line endings, whatever
+# core.autocrlf is set to on this computer.
+* -text

@@ -1,0 +1,834 @@
+{
+ "format": 1,
+ "areas": {
+  "header": {
+   "menu": {
+    "items": [
+     {
+      "id": "home",
+      "visible": true,
+      "label": "Home",
+      "href": "/",
+      "newTab": false,
+      "links": []
+     },
+     {
+      "id": "about",
+      "visible": true,
+      "label": "About",
+      "href": "/about",
+      "newTab": false,
+      "links": []
+     },
+     {
+      "id": "programmes",
+      "visible": true,
+      "label": "Programmes",
+      "href": "/programmes",
+      "newTab": false,
+      "links": []
+     },
+     {
+      "id": "subjects",
+      "visible": true,
+      "label": "Subjects",
+      "href": "",
+      "newTab": false,
+      "links": [
+       {
+        "id": "mathematics",
+        "visible": true,
+        "label": "Mathematics",
+        "href": "/subjects/mathematics",
+        "newTab": false,
+        "description": "Class 10"
+       },
+       {
+        "id": "science",
+        "visible": true,
+        "label": "Science",
+        "href": "/subjects/science",
+        "newTab": false,
+        "description": "Class 10"
+       }
+      ]
+     },
+     {
+      "id": "classes",
+      "visible": true,
+      "label": "Classes",
+      "href": "",
+      "newTab": false,
+      "links": [
+       {
+        "id": "class-6",
+        "visible": true,
+        "label": "Class 6",
+        "href": "/class-6",
+        "newTab": false,
+        "description": "Foundation · Classes 6–8"
+       },
+       {
+        "id": "class-7",
+        "visible": true,
+        "label": "Class 7",
+        "href": "/class-7",
+        "newTab": false,
+        "description": "Foundation · Classes 6–8"
+       },
+       {
+        "id": "class-8",
+        "visible": true,
+        "label": "Class 8",
+        "href": "/class-8",
+        "newTab": false,
+        "description": "Foundation · Classes 6–8"
+       },
+       {
+        "id": "class-9",
+        "visible": true,
+        "label": "Class 9",
+        "href": "/class-9",
+        "newTab": false,
+        "description": "Excel · Classes 9–10"
+       },
+       {
+        "id": "class-10",
+        "visible": true,
+        "label": "Class 10",
+        "href": "/class-10",
+        "newTab": false,
+        "description": "Excel · Classes 9–10"
+       },
+       {
+        "id": "class-11",
+        "visible": true,
+        "label": "Class 11",
+        "href": "/class-11",
+        "newTab": false,
+        "description": "Aspire · Classes 11–12"
+       },
+       {
+        "id": "class-12",
+        "visible": true,
+        "label": "Class 12",
+        "href": "/class-12",
+        "newTab": false,
+        "description": "Aspire · Classes 11–12"
+       }
+      ]
+     },
+     {
+      "id": "teaching-method",
+      "visible": true,
+      "label": "Teaching Method",
+      "href": "/teaching-method",
+      "newTab": false,
+      "links": []
+     },
+     {
+      "id": "contact",
+      "visible": true,
+      "label": "Contact",
+      "href": "/contact",
+      "newTab": false,
+      "links": []
+     }
+    ]
+   }
+  },
+  "footer": {
+   "about": {
+    "description": ""
+   },
+   "columns": {
+    "columns": [
+     {
+      "id": "academy",
+      "visible": true,
+      "heading": "Academy",
+      "links": [
+       {
+        "id": "about",
+        "visible": true,
+        "label": "About",
+        "href": "/about",
+        "newTab": false
+       },
+       {
+        "id": "programmes",
+        "visible": true,
+        "label": "Programmes",
+        "href": "/programmes",
+        "newTab": false
+       },
+       {
+        "id": "teaching-method",
+        "visible": true,
+        "label": "Teaching Method",
+        "href": "/teaching-method",
+        "newTab": false
+       },
+       {
+        "id": "admissions",
+        "visible": true,
+        "label": "Admissions",
+        "href": "/admissions",
+        "newTab": false
+       },
+       {
+        "id": "enquiry",
+        "visible": true,
+        "label": "Enquiry",
+        "href": "/enquiry",
+        "newTab": false
+       },
+       {
+        "id": "faculty",
+        "visible": true,
+        "label": "Faculty",
+        "href": "/faculty",
+        "newTab": false
+       },
+       {
+        "id": "faq",
+        "visible": true,
+        "label": "FAQ",
+        "href": "/faq",
+        "newTab": false
+       },
+       {
+        "id": "contact",
+        "visible": true,
+        "label": "Contact",
+        "href": "/contact",
+        "newTab": false
+       }
+      ]
+     },
+     {
+      "id": "classes",
+      "visible": true,
+      "heading": "Classes",
+      "links": [
+       {
+        "id": "class-6",
+        "visible": true,
+        "label": "Class 6",
+        "href": "/class-6",
+        "newTab": false
+       },
+       {
+        "id": "class-7",
+        "visible": true,
+        "label": "Class 7",
+        "href": "/class-7",
+        "newTab": false
+       },
+       {
+        "id": "class-8",
+        "visible": true,
+        "label": "Class 8",
+        "href": "/class-8",
+        "newTab": false
+       },
+       {
+        "id": "class-9",
+        "visible": true,
+        "label": "Class 9",
+        "href": "/class-9",
+        "newTab": false
+       },
+       {
+        "id": "class-10",
+        "visible": true,
+        "label": "Class 10",
+        "href": "/class-10",
+        "newTab": false
+       },
+       {
+        "id": "class-11",
+        "visible": true,
+        "label": "Class 11",
+        "href": "/class-11",
+        "newTab": false
+       },
+       {
+        "id": "class-12",
+        "visible": true,
+        "label": "Class 12",
+        "href": "/class-12",
+        "newTab": false
+       }
+      ]
+     },
+     {
+      "id": "subjects-and-boards",
+      "visible": true,
+      "heading": "Subjects and boards",
+      "links": [
+       {
+        "id": "mathematics",
+        "visible": true,
+        "label": "Mathematics",
+        "href": "/subjects/mathematics",
+        "newTab": false
+       },
+       {
+        "id": "science",
+        "visible": true,
+        "label": "Science",
+        "href": "/subjects/science",
+        "newTab": false
+       },
+       {
+        "id": "cbse",
+        "visible": true,
+        "label": "CBSE",
+        "href": "/class-10/cbse",
+        "newTab": false
+       },
+       {
+        "id": "telangana-ssc",
+        "visible": true,
+        "label": "Telangana SSC",
+        "href": "/class-10/telangana-ssc",
+        "newTab": false
+       },
+       {
+        "id": "ap-ssc",
+        "visible": true,
+        "label": "AP SSC",
+        "href": "/class-10/ap-ssc",
+        "newTab": false
+       }
+      ]
+     }
+    ]
+   },
+   "portal": {
+    "linkText": "Learning portal"
+   },
+   "bottom": {
+    "copyright": "© 2026 RULINGMIND Academy",
+    "legalLinks": [
+     {
+      "id": "privacy-policy",
+      "visible": true,
+      "label": "Privacy Policy",
+      "href": "/privacy-policy",
+      "newTab": false
+     },
+     {
+      "id": "terms",
+      "visible": true,
+      "label": "Terms",
+      "href": "/terms",
+      "newTab": false
+     }
+    ]
+   }
+  },
+  "details": {
+   "names": {
+    "siteName": "RULINGMIND Academy",
+    "tagline": "Explore. Achieve. Lead."
+   },
+   "logos": {
+    "onDark": {},
+    "onLight": {},
+    "icon": {}
+   },
+   "portal": {
+    "label": "Student Login",
+    "address": "https://learn.rulingmind.com"
+   }
+  },
+  "search": {
+   "defaults": {
+    "titleEnding": "| RULINGMIND Academy",
+    "description": "RULINGMIND Academy: Explore. Achieve. Lead.",
+    "shareImage": {}
+   },
+   "exceptions": {
+    "pages": []
+   }
+  },
+  "legal": {
+   "statements": {
+    "position": "",
+    "boardNote": ""
+   },
+   "privacyContact": {
+    "name": "",
+    "email": "",
+    "address": "",
+    "confirmed": false
+   },
+   "pages": {
+    "privacyPolicy": "/privacy-policy",
+    "terms": "/terms"
+   }
+  }
+ },
+ "withheld": {
+  "legal.statements.position": "RULINGMIND Academy provides online academic support and coaching. We are not a school."
+ },
+ "rendered": {
+  "header": {
+   "texts": [
+    "R",
+    "RULINGMIND",
+    "Academy",
+    ": home",
+    "Home",
+    "About",
+    "Programmes",
+    "Subjects",
+    "Mathematics",
+    "Class 10",
+    "Science",
+    "Class 10",
+    "Classes",
+    "Class 6",
+    "Foundation · Classes 6–8",
+    "Class 7",
+    "Foundation · Classes 6–8",
+    "Class 8",
+    "Foundation · Classes 6–8",
+    "Class 9",
+    "Excel · Classes 9–10",
+    "Class 10",
+    "Excel · Classes 9–10",
+    "Class 11",
+    "Aspire · Classes 11–12",
+    "Class 12",
+    "Aspire · Classes 11–12",
+    "Teaching Method",
+    "Contact",
+    "Student Login",
+    "Open menu",
+    "Home",
+    "About",
+    "Programmes",
+    "Subjects",
+    "Mathematics",
+    "Science",
+    "Classes",
+    "Class 6",
+    "Foundation · Classes 6–8",
+    "Class 7",
+    "Foundation · Classes 6–8",
+    "Class 8",
+    "Foundation · Classes 6–8",
+    "Class 9",
+    "Excel · Classes 9–10",
+    "Class 10",
+    "Excel · Classes 9–10",
+    "Class 11",
+    "Aspire · Classes 11–12",
+    "Class 12",
+    "Aspire · Classes 11–12",
+    "Teaching Method",
+    "Contact",
+    "Student Login"
+   ],
+   "links": [
+    {
+     "href": "/",
+     "texts": [
+      "R",
+      "RULINGMIND",
+      "Academy",
+      ": home"
+     ]
+    },
+    {
+     "href": "/",
+     "texts": [
+      "Home"
+     ]
+    },
+    {
+     "href": "/about",
+     "texts": [
+      "About"
+     ]
+    },
+    {
+     "href": "/programmes",
+     "texts": [
+      "Programmes"
+     ]
+    },
+    {
+     "href": "/subjects/mathematics",
+     "texts": [
+      "Mathematics",
+      "Class 10"
+     ]
+    },
+    {
+     "href": "/subjects/science",
+     "texts": [
+      "Science",
+      "Class 10"
+     ]
+    },
+    {
+     "href": "/class-6",
+     "texts": [
+      "Class 6",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-7",
+     "texts": [
+      "Class 7",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-8",
+     "texts": [
+      "Class 8",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-9",
+     "texts": [
+      "Class 9",
+      "Excel · Classes 9–10"
+     ]
+    },
+    {
+     "href": "/class-10",
+     "texts": [
+      "Class 10",
+      "Excel · Classes 9–10"
+     ]
+    },
+    {
+     "href": "/class-11",
+     "texts": [
+      "Class 11",
+      "Aspire · Classes 11–12"
+     ]
+    },
+    {
+     "href": "/class-12",
+     "texts": [
+      "Class 12",
+      "Aspire · Classes 11–12"
+     ]
+    },
+    {
+     "href": "/teaching-method",
+     "texts": [
+      "Teaching Method"
+     ]
+    },
+    {
+     "href": "/contact",
+     "texts": [
+      "Contact"
+     ]
+    },
+    {
+     "href": "https://learn.rulingmind.com",
+     "texts": [
+      "Student Login"
+     ]
+    },
+    {
+     "href": "/",
+     "texts": [
+      "Home"
+     ]
+    },
+    {
+     "href": "/about",
+     "texts": [
+      "About"
+     ]
+    },
+    {
+     "href": "/programmes",
+     "texts": [
+      "Programmes"
+     ]
+    },
+    {
+     "href": "/subjects/mathematics",
+     "texts": [
+      "Mathematics"
+     ]
+    },
+    {
+     "href": "/subjects/science",
+     "texts": [
+      "Science"
+     ]
+    },
+    {
+     "href": "/class-6",
+     "texts": [
+      "Class 6",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-7",
+     "texts": [
+      "Class 7",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-8",
+     "texts": [
+      "Class 8",
+      "Foundation · Classes 6–8"
+     ]
+    },
+    {
+     "href": "/class-9",
+     "texts": [
+      "Class 9",
+      "Excel · Classes 9–10"
+     ]
+    },
+    {
+     "href": "/class-10",
+     "texts": [
+      "Class 10",
+      "Excel · Classes 9–10"
+     ]
+    },
+    {
+     "href": "/class-11",
+     "texts": [
+      "Class 11",
+      "Aspire · Classes 11–12"
+     ]
+    },
+    {
+     "href": "/class-12",
+     "texts": [
+      "Class 12",
+      "Aspire · Classes 11–12"
+     ]
+    },
+    {
+     "href": "/teaching-method",
+     "texts": [
+      "Teaching Method"
+     ]
+    },
+    {
+     "href": "/contact",
+     "texts": [
+      "Contact"
+     ]
+    },
+    {
+     "href": "https://learn.rulingmind.com",
+     "texts": [
+      "Student Login"
+     ]
+    }
+   ]
+  },
+  "footer": {
+   "texts": [
+    "R",
+    "RULINGMIND",
+    "Academy",
+    "Explore. Achieve. Lead.",
+    "RULINGMIND Academy provides online academic support and coaching. We are not a school.",
+    "Academy",
+    "About",
+    "Programmes",
+    "Teaching Method",
+    "Admissions",
+    "Enquiry",
+    "Faculty",
+    "FAQ",
+    "Contact",
+    "Classes",
+    "Class 6",
+    "Class 7",
+    "Class 8",
+    "Class 9",
+    "Class 10",
+    "Class 11",
+    "Class 12",
+    "Subjects and boards",
+    "Mathematics",
+    "Science",
+    "CBSE",
+    "Telangana SSC",
+    "AP SSC",
+    "Student Login",
+    "Learning portal",
+    "© 2026 RULINGMIND Academy",
+    "Privacy Policy",
+    "Terms"
+   ],
+   "links": [
+    {
+     "href": "/about",
+     "texts": [
+      "About"
+     ]
+    },
+    {
+     "href": "/programmes",
+     "texts": [
+      "Programmes"
+     ]
+    },
+    {
+     "href": "/teaching-method",
+     "texts": [
+      "Teaching Method"
+     ]
+    },
+    {
+     "href": "/admissions",
+     "texts": [
+      "Admissions"
+     ]
+    },
+    {
+     "href": "/enquiry",
+     "texts": [
+      "Enquiry"
+     ]
+    },
+    {
+     "href": "/faculty",
+     "texts": [
+      "Faculty"
+     ]
+    },
+    {
+     "href": "/faq",
+     "texts": [
+      "FAQ"
+     ]
+    },
+    {
+     "href": "/contact",
+     "texts": [
+      "Contact"
+     ]
+    },
+    {
+     "href": "/class-6",
+     "texts": [
+      "Class 6"
+     ]
+    },
+    {
+     "href": "/class-7",
+     "texts": [
+      "Class 7"
+     ]
+    },
+    {
+     "href": "/class-8",
+     "texts": [
+      "Class 8"
+     ]
+    },
+    {
+     "href": "/class-9",
+     "texts": [
+      "Class 9"
+     ]
+    },
+    {
+     "href": "/class-10",
+     "texts": [
+      "Class 10"
+     ]
+    },
+    {
+     "href": "/class-11",
+     "texts": [
+      "Class 11"
+     ]
+    },
+    {
+     "href": "/class-12",
+     "texts": [
+      "Class 12"
+     ]
+    },
+    {
+     "href": "/subjects/mathematics",
+     "texts": [
+      "Mathematics"
+     ]
+    },
+    {
+     "href": "/subjects/science",
+     "texts": [
+      "Science"
+     ]
+    },
+    {
+     "href": "/class-10/cbse",
+     "texts": [
+      "CBSE"
+     ]
+    },
+    {
+     "href": "/class-10/telangana-ssc",
+     "texts": [
+      "Telangana SSC"
+     ]
+    },
+    {
+     "href": "/class-10/ap-ssc",
+     "texts": [
+      "AP SSC"
+     ]
+    },
+    {
+     "href": "https://learn.rulingmind.com",
+     "texts": [
+      "Learning portal"
+     ]
+    },
+    {
+     "href": "/privacy-policy",
+     "texts": [
+      "Privacy Policy"
+     ]
+    },
+    {
+     "href": "/terms",
+     "texts": [
+      "Terms"
+     ]
+    }
+   ]
+  }
+ },
+ "sources": {
+  "frontend/src/app/layout.tsx": "6c85449961bdad6652d046f375cc2a7b4e03590a3f986c00639bea1c47e38836",
+  "frontend/src/components/site/FooterLink.tsx": "3849226f33e9184ba8691831250fdd74166e26724a38830b9c63bfcc4cdd4522",
+  "frontend/src/components/site/MobileMenu.tsx": "16b5a799c211ba4c0948c9c7a99961b50076547a1b9ca257deab2a4c969c2335",
+  "frontend/src/components/site/NavLinks.tsx": "7ba197777a1ad81011d32bb1a282c2acfadb443b6a55cee77b8b045ea1ddf069",
+  "frontend/src/components/site/SiteFooter.tsx": "b23665eba699d22264984419b4d0b7dbd270093216e6b5f90573b7d1e583518e",
+  "frontend/src/components/site/SiteHeader.tsx": "39a6f13a5164e3403e51e2a680082b5f1487851abb23ba3efb4c406bd62b9241",
+  "frontend/src/components/site/Wordmark.tsx": "ccf10499d7b8298c1baad0403665f751172087961886909b299455fac3c50ea1",
+  "frontend/src/content/academics.ts": "852737dde3f1779f5f0374bc0f7945cc288ecc2044c499845180ddfe96a8385e",
+  "frontend/src/content/navigation.ts": "01214a804bb3d847cad62aa0624a218c0c3dcabafe83a4a024d21e1160556248",
+  "frontend/src/lib/site.ts": "ff818e77cf5de50ac31a09c638e418f2b0963bf6ea4171de9935d91a3d2040bb"
+ }
+}

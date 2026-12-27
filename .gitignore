@@ -1,0 +1,75 @@
+# =====================================================================
+# RULINGMIND Academy - .gitignore
+# Prepared for future Git usage (no repository exists yet).
+# =====================================================================
+
+# ---------- Secrets & environment files ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Python / Django (backend) ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+backend/staticfiles/
+backend/media/
+*.sqlite3
+db.sqlite3-journal
+
+# ---------- Node / Next.js (frontend) ----------
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+coverage/
+
+# ---------- Database dumps & backups ----------
+*.dump
+*.sql.gz
+*.backup
+# Any SQL file (a dump saved in the project must never be committed),
+# except the three approved MySQL setup scripts.
+*.sql
+!database/mysql/00_precheck.sql
+!database/mysql/01_create_dev_database_and_user.sql
+!database/mysql/02_grant_test_database.sql
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- Editors & OS ----------
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

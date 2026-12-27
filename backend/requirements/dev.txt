@@ -1,0 +1,9 @@
+# RULINGMIND Academy backend - local development and testing
+-r base.txt
+pytest==8.4.2
+pytest-django==4.14.0
+ruff==0.17.8
+# Imitation Redis for running the rate-limit Lua script in tests (RL13); not a Redis server
+fakeredis==2.42.0
+lupa==2.9
+sortedcontainers==2.4.0

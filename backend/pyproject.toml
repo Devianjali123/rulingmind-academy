@@ -1,0 +1,21 @@
+# Tool configuration only (the backend is not a distributable package).
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+testpaths = ["apps", "config"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["migrations"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "DJ", "S"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+# assert is the normal way to write pytest tests; tests use dummy passwords
+# against the temporary test database only (S105/S106 stay active elsewhere).
+"**/tests/*.py" = ["S101", "S105", "S106"]
