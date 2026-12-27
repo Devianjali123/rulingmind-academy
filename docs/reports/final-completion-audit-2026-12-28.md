@@ -271,3 +271,18 @@ These need a staging server, and then the live server. None of them can be finis
 
 **What this audit changed:** this new report only. There were no code, database, setting, server or Git changes.
 Forms and the public CMS stayed OFF.
+
+---
+
+## Correction note (added 2026-12-28, after the audit)
+
+The Git details above describe the state at the time of the audit. Since then:
+
+- The three commits listed above as pending (`fbaf041`, `93719b2`, `cfc0e14`) were pushed to the existing public
+  GitHub repository, with the owner's explicit approval. This was a normal push, not a force-push.
+- GitHub `main` is at `cfc0e147a0295de6b0640fca98c7151b2c44785a`.
+- This audit report was then committed locally as `1c23e56`. **That commit has not been pushed.**
+- The repository remains public.
+- No website deployment occurred.
+
+The audit's findings above are unchanged.
