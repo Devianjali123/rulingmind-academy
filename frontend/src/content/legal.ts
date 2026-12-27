@@ -56,7 +56,7 @@ export const legalPages: Record<
     related: {
       heading: "Related pages",
       links: [
-        { label: "Contact", text: "Send a message or a privacy request.", href: "/contact", order: 1, published: true },
+        { label: "Contact", text: "The contact form can be used for messages and privacy requests once online submissions open.", href: "/contact", order: 1, published: true },
         { label: "Terms", text: "Placeholder until approved.", href: "/terms", order: 2, published: true },
         { label: "FAQ", text: "Answers based on confirmed information.", href: "/faq", order: 3, published: true },
       ],

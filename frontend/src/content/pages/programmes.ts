@@ -99,7 +99,7 @@ export const programmesPage = {
     draft: true,
     eyebrow: site.tagline,
     heading: "Ask about any class",
-    text: "Send an enquiry about any class from 6 to 12, or learn more about the Academy.",
+    text: "Learn more about the Academy. Online enquiries about any class from 6 to 12 will open after the privacy notice and consent arrangements are approved.",
     links: [
       { label: "Send an enquiry", href: "/enquiry", order: 1, published: true },
       { label: "Admissions", href: "/admissions", order: 2, published: true },

@@ -50,7 +50,7 @@ const template: ClassCopy = {
   intro: "Online academic support and coaching for Class {class} students in Andhra Pradesh and Telangana.",
   overviewHeading: "About Class {class}",
   overviewText:
-    "Class {class} is part of the {programme} programme. Send an enquiry to ask about Class {class}; an enquiry does not reserve a place.",
+    "Class {class} is part of the {programme} programme. Online enquiries will open after the privacy notice and consent arrangements are approved; an enquiry does not reserve a place.",
   facts: [
     {
       icon: "steps",
@@ -109,7 +109,7 @@ const template: ClassCopy = {
   ],
   cta: {
     heading: "Ask about Class {class}",
-    text: "Send an enquiry about Class {class}, or explore the programmes and the way we teach.",
+    text: "Explore the programmes and the way we teach. Online enquiries about Class {class} will open after the privacy notice and consent arrangements are approved.",
     links: [
       { label: "Send an enquiry", href: "/enquiry", order: 1, published: true },
       { label: "Programmes", href: "/programmes", order: 2, published: true },

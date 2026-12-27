@@ -48,7 +48,7 @@ export const admissionsPage = {
     eyebrow: "Admissions",
     title: "Admissions information",
     intro:
-      "Enquiries are open for every class from 6 to 12. Fees, schedules, eligibility and admission procedures will be published after approval.",
+      "Online enquiries for every class from 6 to 12 will open after the privacy notice and consent arrangements are approved. Fees, schedules, eligibility and admission procedures will be published after approval.",
     image: { illustration: "admissions", alt: "" },
     pattern: "diagonal",
     highlights: ["Classes 6–12", "3 programmes", "Fees awaiting approval"],
