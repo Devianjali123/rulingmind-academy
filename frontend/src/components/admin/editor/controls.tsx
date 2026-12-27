@@ -223,23 +223,31 @@ export function PickerControl({ id, spec, value, error, onChange }: ControlProps
   const help = spec.help || (artwork ? "Artwork that belongs to the website, used when no uploaded image is chosen." : undefined);
   return (
     <FieldShell id={id} label={spec.label} required={spec.required} help={help} error={error}>
-      <button
-        id={id}
-        type="button"
-        onClick={() => setOpen(!open)}
-        aria-expanded={open}
-        aria-labelledby={`${id}-label ${id}-value`}
-        aria-describedby={describedBy(id, help, error)}
-        className={cn(controlClass, borderFor(error), "flex min-h-12 items-center gap-3 text-left")}
-      >
-        {value ? <span className="shrink-0 text-gold-dark">{draw(value, false)}</span> : null}
-        <span id={`${id}-value`} className="flex-1">
-          {value ? choiceLabel(value) : "None"}
-        </span>
-        <span aria-hidden="true" className="text-sm font-semibold text-blue-bright">
-          {open ? "Close" : "Change"}
-        </span>
-      </button>
+      {/* The preview sits beside the button, not inside it: any text drawn in the artwork is decoration,
+          and every word visible on the button is part of its name (WCAG 2.5.3, Label in Name). */}
+      <div className="flex items-center gap-3">
+        {value ? (
+          <span aria-hidden="true" className="shrink-0 text-gold-dark">
+            {draw(value, false)}
+          </span>
+        ) : null}
+        <button
+          id={id}
+          type="button"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-labelledby={`${id}-label ${id}-value ${id}-action`}
+          aria-describedby={describedBy(id, help, error)}
+          className={cn(controlClass, borderFor(error), "flex min-h-12 min-w-0 flex-1 items-center gap-3 text-left")}
+        >
+          <span id={`${id}-value`} className="flex-1">
+            {value ? choiceLabel(value) : "None"}
+          </span>{" "}
+          <span id={`${id}-action`} className="text-sm font-semibold text-blue-bright">
+            {open ? "Close" : "Change"}
+          </span>
+        </button>
+      </div>
       {open && (
         <div
           role="group"
