@@ -5,7 +5,8 @@ Report written 2026-12-27.
 **Status:**
 - **FM-1:** accepted by the owner (Option B).
 - **FM-2:** accepted by the owner, including migration `enquiries.0008`.
-- **FM-3, FM-4, FM-5 and FM-6:** built and verified on 2026-12-27; **awaiting owner review**.
+- **FM-3, FM-4, FM-5 and FM-6:** built and verified on 2026-12-27; **accepted by the owner** (acceptance recorded 2026-12-28).
+- **The Form Field Manager (FM-1 to FM-6) is complete and accepted.**
 
 **What stays off and untouched:**
 - Public forms (`ACADEMY_FORMS_ENABLED`) and the public CMS (`ACADEMY_PUBLIC_CMS`) remained OFF throughout.

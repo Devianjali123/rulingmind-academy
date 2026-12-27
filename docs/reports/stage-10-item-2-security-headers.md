@@ -1,6 +1,6 @@
 # Stage 10 Item 2: browser security headers and Content Security Policy (report-only)
 
-Built and tested on 2026-12-25, as the owner decided (D1–D9). **Awaiting owner review.**
+Built and tested on 2026-12-25, as the owner decided (D1–D9). **Accepted by the owner on 2026-12-25.**
 
 - **The CSP is report-only.** Browsers report what it would block, and block nothing.
 - **Enforcement stays off** until the owner approves it separately.

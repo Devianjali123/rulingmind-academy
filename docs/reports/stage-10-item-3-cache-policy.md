@@ -1,6 +1,6 @@
 # Stage 10 Item 3: cache policy
 
-Built and tested on 2026-12-25, as the owner decided (C1–C5). **Awaiting owner review.**
+Built and tested on 2026-12-25, as the owner decided (C1–C5). **Accepted by the owner on 2026-12-25.**
 
 - No database change and no migration. Forms stay off, the CMS switch stays off, and nothing was published.
 - The CSP is still report-only (`REPORT_ONLY = True` in both files). HSTS, Nginx and the CDN are not configured. The Nginx and CDN rules are documented only (architecture §4.13b).

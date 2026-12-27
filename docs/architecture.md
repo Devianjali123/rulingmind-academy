@@ -1380,7 +1380,7 @@ permissions to the screens. Django still checks every request.
 - *Known limitations:* the Media Library screens do not show testimonial uses
   yet (Stage 5-5).
 
-**Closeout and T8 follow-up (2026-12-23, owner request; awaiting review).**
+**Closeout and T8 follow-up (2026-12-23, owner request; accepted with Stage 5-4 on 2026-12-23).**
 The owner accepted the main 5-4 implementation subject to two items:
 
 1. *Browser test fix:* the error-state step now opens the list and waits only
@@ -1621,7 +1621,7 @@ withdrawal and unpublishing, restore, two-person publishing, privacy, audit)
 and `apps/reports/tests/test_r9.py` (R9: roles, counts, filters, privacy,
 exports). Results are in the Stage 5-6 report.
 
-### 4.12g Stage 5-7: final Stage 5 verification (done 2026-12-23, awaiting review)
+### 4.12g Stage 5-7: final Stage 5 verification (done 2026-12-23; completed and accepted 2026-12-23)
 
 No code change was needed: every suite passed, so nothing was fixed or
 altered. No migration; nothing applied to the development database.
@@ -1629,7 +1629,8 @@ altered. No migration; nothing applied to the development database.
 **Stage 5 status:** 5-1 data model, 5-2 Admin API and workflow (with the T8
 "flag for review" correction), 5-3 Media Library backend, 5-4 Testimonials
 screens, 5-5 Media Library screens and 5-6 CMS Testimonials section and R9
-report are accepted. 5-7 (this verification) awaits review.
+report are accepted. 5-7 (this verification) was completed and accepted by
+the owner on 2026-12-23. **Stage 5 is complete.**
 
 **Final results** (protected test database `test_rulingmind_academy_dev` and
 temporary servers on ports 8010/3010 only):
@@ -1713,7 +1714,7 @@ Testimonials and Media Library additions run only on the test database.
 - *Still off:* the six public forms; no page or testimonial is published;
   no retention period approved (nothing is deleted automatically).
 
-### 4.12h Phase 2D: public website connected to published CMS content (built 2026-12-24, awaiting review)
+### 4.12h Phase 2D: public website connected to published CMS content (built 2026-12-24; C1, C2, C3 and C6 accepted; C4 deferred; Phase 2D not yet complete)
 
 Decisions W1–W14 (approved 2026-12-23). **The connection is built but switched
 OFF**: the public website still shows the pages from `frontend/src/content/`,
@@ -2048,7 +2049,7 @@ Admin Console sign-in limits and the public forms.
    record the result with the date and the hosting set-up. Repeat after any
    change to the proxies, CDN or load balancer.
 
-### 4.13a Stage 10 Item 2: browser security headers and CSP (built 2026-12-25, REPORT-ONLY, awaiting review)
+### 4.13a Stage 10 Item 2: browser security headers and CSP (built 2026-12-25, REPORT-ONLY; accepted 2026-12-25)
 
 Owner decisions D1–D9 (2026-12-25). **The Content Security Policy (CSP) is sent
 as `Content-Security-Policy-Report-Only`: the browser reports what it would
@@ -2133,7 +2134,7 @@ no change to caching (Item 3), cookies, CSRF, MFA, sessions or publishing.
   `base.py`, delete the two new files and their test, rebuild. No database
   part.
 
-### 4.13b Stage 10 Item 3: cache policy (built 2026-12-25, awaiting review)
+### 4.13b Stage 10 Item 3: cache policy (built 2026-12-25; accepted 2026-12-25)
 
 Owner decisions C1–C5 (2026-12-25). No migration, no new package; the CSP stays
 report-only and HSTS stays deferred. **Rule: nothing private, unpublished or
@@ -2179,7 +2180,7 @@ shared cache without checking with the server first.**
   `importer.py` and `export.mjs` from the backup and delete
   `src/lib/cache-policy.ts`; rebuild. No database part.
 
-### 4.13c Stage 10 Item 4: shared rate limits in Redis (built 2026-12-25, awaiting review)
+### 4.13c Stage 10 Item 4: shared rate limits in Redis (built 2026-12-25; accepted 2026-12-25 for laptop work only; Linux staging checks blocked until a staging server exists)
 
 Owner decisions RL1–RL17 (2026-12-25). No migration, no database change, no
 frontend change. **Every existing limit, the requests that count and every
@@ -2357,7 +2358,7 @@ two variables from the server's `.env` and restart. No database part.
     `/class-<n>/<subject>` (`cms/subject-pages`, Super Admin), always created
     empty. The pages `/subjects/mathematics` and `/subjects/science` stay.
   - Faculty profiles come later.
-- **Stage 4A-1 (built and tested 2026-12-21, awaiting review): secure
+- **Stage 4A-1 (built and tested 2026-12-21; accepted): secure
   client address and form abuse protection.** No migration, no database
   change, forms still switched off. One shared client-address module
   (`apps/core/net.py`) for the Admin Console and the forms; the
@@ -2371,8 +2372,9 @@ two variables from the server's `.env` and restart. No database part.
   forms stay switched off until the consent and privacy arrangements for
   children are reviewed and approved (a tick-box alone is not treated as
   valid parental consent).
-- **Stage 4A-2 (built, 1,015 tests passed, migrations applied to the
-  development database 2026-12-21; awaiting review): one table
+- **Stage 4A-2 (design approved; built; 1,015 tests accepted; migrations
+  applied to the development database and verified 2026-12-21; stage
+  accepted): one table
   for the six forms and database-enforced one-use tokens.** Owner decisions:
   plain SHA-256 of the complete signed token, UNIQUE index, the database as the
   final authority (no cache), two separate migrations with row guards, genuine
